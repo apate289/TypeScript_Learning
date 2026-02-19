@@ -19,7 +19,7 @@
     "danger-plugin-lighthouse": "^0.5.2",
     "danger-plugin-spellcheck": "^1.5.0",
     "fb-watchman": "^2.0.1",
-    "glob": "^7.2.3",
+    "glob": "^13.0.5",
     "gray-matter": "4.0.3",
     "reflect-metadata": "^0.1.13",
     "remark": "^11.0.2",
